@@ -15,11 +15,9 @@
 
 ### 01 · Sobre mí
 
-Desarrollador **Full Stack Junior** enfocado en **React Native (Expo), Next.js y TypeScript**. Soy fundador y programador principal de **Wayrex**, una plataforma de servicios basada en geolocalización que conecta a las personas con negocios y proveedores cercanos. Me encargo del producto completo: app móvil, web, base de datos geoespacial, pagos y automatizaciones.
+Desarrollador **Full Stack Junior** enfocado en **React Native (Expo), Next.js y TypeScript**. Trabajo como **desarrollador de software junior en Lean Solutions Group**. Por mi cuenta soy fundador y programador principal de **Wayrex**, una plataforma de servicios basada en geolocalización que conecta a las personas con negocios y proveedores cercanos. Me encargo del producto completo: app móvil, web, base de datos geoespacial, pagos y automatizaciones.
 
-Trabajo como **desarrollador de software junior en Lean Solutions Group**, hago proyectos freelance desde junio de 2026 y me formo en desarrollo de software en **Campuslands**.
-
-Me caracterizo por la **autonomía para llevar un producto de la idea a producción, la resolución de problemas, el aprendizaje rápido y el trabajo en equipo**.
+Estudio **Ingeniería Metalúrgica en la UIS**, me formo como técnico en desarrollo de software en **Campuslands** y hago proyectos freelance desde junio de 2026.
 
 ---
 
@@ -55,6 +53,10 @@ Me caracterizo por la **autonomía para llevar un producto de la idea a producci
 ![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+
+**Habilidades blandas**
+
+Responsabilidad · Disciplina · Proactividad · Adaptabilidad · Comunicación · Paciencia · Trabajo en equipo · Aprendizaje continuo
 
 ---
 
@@ -151,8 +153,9 @@ Entrenamiento del modelo e integración web.
 **Lean Solutions Group** · Contrato de aprendizaje<br/>
 **Febrero 2026 – Presente**
 
-#### Fundador y Desarrollador Full Stack
-**Wayrex** · Bucaramanga, Santander<br/>
+#### Proyectos propios y freelance
+
+**Wayrex** · Fundador y desarrollador full stack (proyecto propio)<br/>
 **Junio 2026 – Presente**
 
 - Desarrollo de la app móvil con **React Native (Expo)** y la web con **Next.js + TypeScript**.
@@ -160,8 +163,7 @@ Entrenamiento del modelo e integración web.
 - Integración de pagos con **Wompi** y automatizaciones con **n8n**.
 - Preparación de publicación en App Store y Play Store con **EAS Build**, política de privacidad y términos (Ley 1581 de 2012).
 
-#### Desarrollador Freelance
-**Independiente**<br/>
+**Proyectos freelance** · Trabajos independientes para clientes<br/>
 **Junio 2026 – Presente**
 
 - Desarrollo de aplicaciones web y móviles para clientes, de la idea a producción.
@@ -170,12 +172,15 @@ Entrenamiento del modelo e integración web.
 
 ### 05 · Formación
 
-#### Desarrollo de Software — Campuslands
-**2026 – Presente**<br/>
+#### Ingeniería Metalúrgica — Universidad Industrial de Santander (UIS)
+**Agosto 2023 – Presente** · Bucaramanga, Santander
+
+#### Técnico en Desarrollo de Software — Campuslands
+**Enero 2026 – Presente** · Floridablanca, Santander<br/>
 Formación intensiva en desarrollo de software full stack.
 
-#### Ingeniería Metalúrgica — Universidad Industrial de Santander (UIS)
-**2023 – Presente** · Bucaramanga, Santander
+#### Bachiller Técnico — I.E. Dámaso Zapata
+**2022**
 
 <!--
 ### 06 · Certificaciones
@@ -208,7 +213,7 @@ Formación intensiva en desarrollo de software full stack.
 
 ### 08 · Contacto
 
-**Bucaramanga, Santander, Colombia**<br/>
+**Piedecuesta, Santander, Colombia**<br/>
 **LinkedIn:** [linkedin.com/in/nicolas-naranjo-0b8720257](https://www.linkedin.com/in/nicolas-naranjo-0b8720257)<br/>
 **Portafolio:** [mi-portafolio-kappa-seven.vercel.app](https://mi-portafolio-kappa-seven.vercel.app/)<br/>
 **GitHub:** [github.com/isnowyy](https://github.com/isnowyy)
